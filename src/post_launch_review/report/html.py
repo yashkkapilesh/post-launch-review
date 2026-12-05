@@ -41,6 +41,7 @@ from .common import (
     target_text,
     value,
 )
+from .presentation import enhance_report
 
 CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src data:; font-src data:"
 CHART_W = 640
@@ -455,6 +456,7 @@ def _method(report: Report) -> str:
                                            for k, v in items) + "</dl>"
 
 
+@enhance_report
 def render_html(report: Report) -> str:
     llm = ""
     if report.llm_note:

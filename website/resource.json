@@ -1,0 +1,17 @@
+{
+  "id": "post-launch-review",
+  "title": "Post-launch Review",
+  "category": "metrics-experimentation",
+  "summary": "Check what the launch actually changed.",
+  "useCase": "Compare promised PRD targets with daily metrics and customer feedback to support a keep, iterate or kill review.",
+  "output": "Target-by-target results, trend and attribution cautions, customer-feedback context, a review recommendation, HTML/Markdown/JSON and a share card.",
+  "platform": "Python CLI",
+  "type": "tool",
+  "rank": -56,
+  "helpers": [],
+  "image": "assets/tools/post-launch-review-900.webp",
+  "imageAlt": "Conceptual editorial cover for Post-launch Review.",
+  "repository": "https://github.com/yashkkapilesh/post-launch-review",
+  "download": "downloads/tools/post-launch-review-source.zip",
+  "page": "resources/post-launch-review.html"
+}
