@@ -1,0 +1,18 @@
+name: New target phrasing or rule
+description: A PRD target the parser misses, a metrics/feedback export it cannot read, or a sentiment word to add
+labels: ["rule"]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: The line, header row or comment (made up or anonymised)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should post-launch-review read from it?
+      description: "e.g. metric 'activation', baseline 32%, target 40%, deadline 2026-11-30, direction up."
+    validations:
+      required: true

@@ -1,0 +1,33 @@
+name: Bug report
+description: A number looks wrong, a file will not load, or a report renders badly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping! Please do not paste real planning data or names; three made-up rows that reproduce the issue are perfect."
+  - type: input
+    id: version
+    attributes:
+      label: post-launch-review version
+      placeholder: "post-launch-review --version"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal CSV rows and command
+      description: The header row, a few rows of each file, and the exact command.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: "e.g. expected impact bias 2.0x, got 1.6x; or the card text overlaps the diagram."
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and Python version

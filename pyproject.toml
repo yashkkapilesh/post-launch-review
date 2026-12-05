@@ -1,0 +1,74 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "post-launch-review"
+version = "0.1.0"
+description = "An open post-launch evaluation for PMs: PRD targets checked against daily metrics and feedback, with a keep / iterate / kill verdict."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "yashkkapilesh" }]
+keywords = ["product-management", "post-launch", "launch-review", "metrics", "prd", "experimentation", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/yashkkapilesh/post-launch-review"
+Issues = "https://github.com/yashkkapilesh/post-launch-review/issues"
+Changelog = "https://github.com/yashkkapilesh/post-launch-review/blob/main/CHANGELOG.md"
+
+[project.scripts]
+post-launch-review = "post_launch_review.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/post_launch_review"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003", "B905", "SIM105"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E501"]
+"src/post_launch_review/report/card.py" = ["E501"]
+"src/post_launch_review/report/chart.py" = ["E501"]
+"src/post_launch_review/sentiment.py" = ["E501"]
+"src/post_launch_review/engine.py" = ["E501"]
+"src/post_launch_review/prd.py" = ["E501"]
+"src/post_launch_review/report/text.py" = ["E501"]
+"src/post_launch_review/report/html.py" = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["post_launch_review"]
+known-local-folder = ["helpers"]

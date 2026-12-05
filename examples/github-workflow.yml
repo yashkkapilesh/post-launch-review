@@ -1,0 +1,24 @@
+# .github/workflows/post-launch-review.yml
+# Re-runs the post-launch review every Monday and on demand; the report lands in the job
+# summary and as an artifact. Export your metrics and feedback into the repo first (or add a
+# step that does).
+name: Post-launch review
+on:
+  schedule:
+    - cron: "23 8 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: yashkkapilesh/post-launch-review@v0.1.0   # pin to a commit SHA in production
+        id: review
+        with:
+          prd: docs/prd/quick-reorder.md
+          metrics: data/quick-reorder-metrics.csv
+          feedback: data/quick-reorder-feedback.csv
+          fail-on: kill
+      - run: echo "Verdict ${{ steps.review.outputs.verdict }}"

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/yashkkapilesh/post-launch-review/security/advisories/new
+    about: Please report security issues privately, not as public issues.
+  - name: Questions and ideas
+    url: https://github.com/yashkkapilesh/post-launch-review/discussions
+    about: Ask how to phrase PRD targets or share how your team runs launch reviews.

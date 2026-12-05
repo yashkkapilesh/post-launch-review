@@ -1,0 +1,6 @@
+{
+  "name": "post-launch-review",
+  "description": "The post-launch review nobody runs, in one command. Reads the targets from your PRD, checks them against daily metrics (before/after, effect size, a pre-launch trend check) and customer feedback, and says keep, iterate or kill, with reasons. HTML report, share card, badge, CI gate. Local, deterministic, stdlib only.",
+  "topics": ["product-management", "post-launch-review", "launch", "prd", "product-metrics", "analytics", "experimentation", "customer-feedback", "cli", "python", "github-action", "agent-skills"],
+  "homepage": ""
+}
