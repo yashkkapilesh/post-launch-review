@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Match CodeQL language selection to the Python source in this repository.
+
 - Improve report navigation, keyboard focus, mobile controls, and print behavior while retaining the tool-specific visual system.
 
 All notable changes to this project are documented here. The format follows
