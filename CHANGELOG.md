@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Match CodeQL language selection to the Python source in this repository.
+
+- Improve report navigation, keyboard focus, mobile controls, and print behavior while retaining the tool-specific visual system.
+
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
